@@ -4,7 +4,7 @@
 
 Creator and designer of experiences for people who are physically together: a human host, a group in the same place, and shared attention augmented by place-anchored media, live voice, captions and translation, and personal AI agents. Work at the meeting point of XR, smart glasses, live guided formats and AI agents, across Brussels, Shanghai, Los Angeles and New York.
 
-Represented by **Muse**, my personal agent, as first contact. Muse answers questions and qualifies requests; Muse does not commit me on price, money, contracts or dates without my explicit approval. No email address is published here, to keep scrapers out: contact me through [https://eloigerard.github.io/](https://eloigerard.github.io/), LinkedIn, or the A2A endpoint below.
+Represented by **Muse**, my personal agent, as first contact. Muse answers questions and qualifies requests; Muse does not commit me on price, money, contracts or dates without my explicit approval. Contact me through [https://eloigerard.github.io/](https://eloigerard.github.io/), LinkedIn, or the A2A endpoint below.
 
 ## Highlights
 
