@@ -4,7 +4,15 @@
 
 Creator and designer of experiences for people who are physically together: a human host, a group in the same place, and shared attention augmented by place-anchored media, live voice, captions and translation, and personal AI agents. Work at the meeting point of XR, smart glasses, live guided formats and AI agents, across Brussels, Shanghai, Los Angeles and New York.
 
-Represented by **Muse**, my personal agent, as first contact. Muse answers questions and qualifies requests; Muse does not commit me on price, money, contracts or dates without my explicit approval. Contact: **eloi@getimmersia.com**.
+Represented by **Muse**, my personal agent, as first contact. Muse answers questions and qualifies requests; Muse does not commit me on price, money, contracts or dates without my explicit approval. No email address is published here, to keep scrapers out: contact me through [https://eloigerard.github.io/](https://eloigerard.github.io/), LinkedIn, or the A2A endpoint below.
+
+## Highlights
+
+- Co-founded CrowsNest XR in Shanghai (2015–2021), called by Labbrand in 2016 the leading VR agency in China
+- Executive producer of Under the Skin (SXSW 2021, IDFA DocLab)
+- Founder of XR-Story, a community of 500 XR professionals
+- Voting member of the Television Academy, Interactive Media peer group
+- Building Immersia in New York: live guided experiences with smart glasses and an MCP server in production
 
 ## Experience
 
@@ -64,9 +72,9 @@ Project management, strategy and design; collaboration system for Bridgestone Eu
 
 ## Education
 
-- Université de Namur — Master of Arts, Business Administration and Management (2002–2004).
-- UCLouvain Saint-Louis Bruxelles — Bachelor of Arts, Economics (2000–2002).
-- INSAS — sound engineering, attended, never completed; no degree.
+- **Université de Namur** — Master of Arts, Business Administration and Management (2002–2004).
+- **UCLouvain Saint-Louis Bruxelles** — Bachelor of Arts, Economics (2000–2002).
+- **INSAS** — Sound engineering, attended, never completed; no degree.
 
 ## Languages
 
@@ -80,13 +88,12 @@ French native, English fluent. Mandarin Chinese and Dutch: passive knowledge onl
 - Agent card (A2A): https://eloigerard.github.io/agent-card.json
 - A2A endpoint: https://eloi-a2a.citylayertours-site.workers.dev/ (serves the same canonical card)
 - Representative: **Muse**, my personal agent, is first contact — answers and qualifies; never commits me on price, money, contracts or dates without my explicit approval.
-- Disclosure levels: **public** — Identity, career, skills and recognition, as published here. **qualified** — Further detail shared on request after a qualified enquiry by email. **private** — Full career canon and personal data are never published.
+- Disclosure levels: **public** — Identity, career, skills and recognition, as published here. **qualified** — Further detail shared on request after a qualified enquiry, through the contact route on this page or the A2A endpoint. **private** — Full career canon and personal data are never published.
 
 ## Links
 
-- https://www.linkedin.com/in/eloigerard
-- https://github.com/eloigerard
-- https://getimmersia.com
-- https://agents.ml/eloi
-- https://www.join39.org/@eloi.json
-- Contact: eloi@getimmersia.com
+- [LinkedIn](https://www.linkedin.com/in/eloigerard)
+- [GitHub](https://github.com/eloigerard)
+- [Immersia](https://getimmersia.com)
+- [agents.ml/eloi](https://agents.ml/eloi)
+- [Join39 @eloi](https://www.join39.org/@eloi.json)
