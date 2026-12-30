@@ -96,9 +96,10 @@ French native, English fluent. Mandarin Chinese and Dutch: passive knowledge onl
 - Machine-readable profile: https://eloigerard.github.io/profile.json (schema.org Person)
 - llms.txt: https://eloigerard.github.io/llms.txt
 - Agent card (A2A): https://eloigerard.github.io/agent-card.json
+- MCP endpoint (Streamable HTTP, read-only): https://eloi-mcp.citylayertours-site.workers.dev/
 - A2A endpoint: https://eloi-a2a.citylayertours-site.workers.dev/ (serves the same canonical card)
 - Representative: Muse, my personal agent, helps with first contact on a deferred basis. Messages are reviewed in batches; replies are prepared by Muse and approved by me before sending. No real-time response is promised, and Muse does not commit me on price, money, contracts or dates without my explicit approval.
-- Disclosure levels: **public** — Identity, career, skills and recognition, as published here. **qualified** — Further detail shared on request after a qualified enquiry, through the contact route on this page or the A2A endpoint. **private** — Full career canon and personal data are never published.
+- Disclosure levels: **public** — Identity, career, skills and recognition, as published here. **qualified** — Further detail shared on request after a qualified enquiry, through the contact route on this page (email reveal or LinkedIn) or the A2A endpoint. The MCP server serves public information only and takes no messages. **private** — Full career canon and personal data are never published.
 
 ## Links
 
