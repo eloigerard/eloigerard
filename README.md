@@ -4,7 +4,7 @@
 
 Creator and designer of experiences for people who are physically together: a human host, a group in the same place, and shared attention augmented by place-anchored media, live voice, captions and translation, and personal AI agents. Work at the meeting point of XR, smart glasses, live guided formats and AI agents, across Brussels, Shanghai, Los Angeles and New York.
 
-Muse, my personal agent, helps with first contact on a deferred basis. Messages are reviewed in batches; replies are prepared by Muse and approved by me before sending. No real-time response is promised, and Muse does not commit me on price, money, contracts or dates without my explicit approval. Contact me through [https://eloigerard.github.io/](https://eloigerard.github.io/), LinkedIn, or the A2A endpoint below.
+Muse, my personal agent, helps with first contact on a deferred basis. Messages are reviewed in batches; replies are prepared by Muse and approved by me before sending. No real-time response is promised, and Muse does not commit me on price, money, contracts or dates without my explicit approval. Contact me through [https://eloigerard.github.io/](https://eloigerard.github.io/) or LinkedIn. The A2A endpoint below is discovery only; messages sent there are not read.
 
 ## Selected work
 
@@ -97,9 +97,9 @@ French native, English fluent. Mandarin Chinese and Dutch: passive knowledge onl
 - llms.txt: https://eloigerard.github.io/llms.txt
 - Agent card (A2A): https://eloigerard.github.io/agent-card.json
 - MCP endpoint (Streamable HTTP, read-only): https://eloi-mcp.citylayertours-site.workers.dev/
-- A2A endpoint: https://eloi-a2a.citylayertours-site.workers.dev/ (serves the same canonical card)
+- A2A endpoint: https://eloi-a2a.citylayertours-site.workers.dev/ (discovery only, serves the same canonical card; messages there are not stored, forwarded or read)
 - Representative: Muse, my personal agent, helps with first contact on a deferred basis. Messages are reviewed in batches; replies are prepared by Muse and approved by me before sending. No real-time response is promised, and Muse does not commit me on price, money, contracts or dates without my explicit approval.
-- Disclosure levels: **public** — Identity, career, skills and recognition, as published here. **qualified** — Further detail shared on request after a qualified enquiry, through the contact route on this page (email reveal or LinkedIn) or the A2A endpoint. The MCP server serves public information only and takes no messages. **private** — Full career canon and personal data are never published.
+- Disclosure levels: **public** — Identity, career, skills and recognition, as published here. **qualified** — Further detail shared on request after a qualified enquiry, through the contact route on this page (email reveal or LinkedIn). The MCP server serves public information only and takes no messages; the A2A endpoint is discovery only and does not store, forward or read messages. **private** — Full career canon and personal data are never published.
 
 ## Links
 
