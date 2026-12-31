@@ -1,10 +1,10 @@
 # Eloi Gerard
 
-**Creator/designer — XR, smart glasses and co-present group experiences. New York.**
+**Creative Technologist — XR, smart glasses & AI agents. New York.**
 
-Creator and designer of experiences for people who are physically together: a human host, a group in the same place, and shared attention augmented by place-anchored media, live voice, captions and translation, and personal AI agents. Work at the meeting point of XR, smart glasses, live guided formats and AI agents, across Brussels, Shanghai, Los Angeles and New York.
+Creative technologist designing experiences for people who are physically together: a human host, a group in the same place, and shared attention augmented by place-anchored media, live voice, captions and translation, and personal AI agents. Work at the meeting point of XR, smart glasses, live guided formats and AI agents, across Brussels, Shanghai, Los Angeles and New York.
 
-Muse, my personal agent, helps with first contact on a deferred basis. Messages are reviewed in batches; replies are prepared by Muse and approved by me before sending. No real-time response is promised, and Muse does not commit me on price, money, contracts or dates without my explicit approval. Contact me through [https://eloigerard.github.io/](https://eloigerard.github.io/) or LinkedIn. The A2A endpoint below is discovery only; messages sent there are not read.
+The best way to reach me is email or LinkedIn. Muse, my personal agent, helps me prepare replies; nothing is sent or committed on price, money, contracts or dates without my approval. Contact me through [https://eloigerard.github.io/](https://eloigerard.github.io/) or LinkedIn. The A2A endpoint below is discovery only; messages sent there are not read.
 
 ## Selected work
 
@@ -70,7 +70,7 @@ Project management, strategy and design; collaboration system for Bridgestone Eu
 
 ## Skills
 
-- **Co-present and live experience design** — Live guided formats and group experiences, place-anchored media, immersive storytelling, live captions and AI translation, human-hosted experiences augmented by personal agents.
+- **Co-present and live experience design** — Product and interaction design for live guided formats and group experiences: place-anchored media, immersive storytelling, live captions and AI translation, human-hosted experiences augmented by personal agents.
 - **XR, VR, AR and smart glasses** — Smart-glasses experience design, Unity, Unreal Engine, WebXR, real-time 3D, 360 video, projection mapping, 3D scanning.
 - **AI agents, MCP and A2A** — Design of agent interfaces for live experiences, MCP (Model Context Protocol) and A2A integration, generative AI APIs, speech and AI translation, generative prototyping.
 - **Creative technology and product leadership** — Creative coding in Python, TypeScript and WebGL; product strategy and roadmapping; cross-functional team leadership; international market entry across China, APAC, Europe and the US.
@@ -98,7 +98,7 @@ French native, English fluent. Mandarin Chinese and Dutch: passive knowledge onl
 - Agent card (A2A): https://eloigerard.github.io/agent-card.json
 - MCP endpoint (Streamable HTTP, read-only): https://eloi-mcp.citylayertours-site.workers.dev/
 - A2A endpoint: https://eloi-a2a.citylayertours-site.workers.dev/ (discovery only, serves the same canonical card; messages there are not stored, forwarded or read)
-- Representative: Muse, my personal agent, helps with first contact on a deferred basis. Messages are reviewed in batches; replies are prepared by Muse and approved by me before sending. No real-time response is promised, and Muse does not commit me on price, money, contracts or dates without my explicit approval.
+- Representative: The best way to reach me is email or LinkedIn. Muse, my personal agent, helps me prepare replies; nothing is sent or committed on price, money, contracts or dates without my approval.
 - Disclosure levels: **public** — Identity, career, skills and recognition, as published here. **qualified** — Further detail shared on request after a qualified enquiry, through the contact route on this page (email reveal or LinkedIn). The MCP server serves public information only and takes no messages; the A2A endpoint is discovery only and does not store, forward or read messages. **private** — Full career canon and personal data are never published.
 
 ## Links
